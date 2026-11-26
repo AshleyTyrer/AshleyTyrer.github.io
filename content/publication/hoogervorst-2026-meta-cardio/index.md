@@ -8,7 +8,7 @@ authors:
   - Ashley Tyrer
   - Micah Allen
 date: "2026-11-24"
-doi: "https://doi.org/10.1016/j.cognition.2026.106744"
+doi: "https://doi.org/10.64898/2026.11.13.765855"
 
 publication_types: ["3"]
 
