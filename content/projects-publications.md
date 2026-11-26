@@ -26,6 +26,8 @@ Dewari PS, Southgate B, Mccarten K, Monogarov G, O'Duibhir E, Quinn N, **Tyrer A
 
 ## Preprints
 
+Hoogervorst K, Banellis L, Everaerts S, Bavato F, **Tyrer A**, Allen M (2026). Cardiac-confidence coupling is modulated by sensory but not higher-order uncertainty. *bioRxiv*, 2026. https://doi.org/10.64898/2026.11.13.765855
+
 Vejlø M, Nikolova N, Banellis L, **Tyrer A**, Skvortsova V, Hauser T, Allen M (2026). Dissociable microstructural correlates of learning rate and learning noise in gamified reward-based decision-making. *bioRxiv*, 2026. https://doi.org/10.64898/2026.02.24.707646
 
 Hoogervorst K, Banellis L, Fardo F, Xue K, **Tyrer A**, Rahnev D, Allen M (2024). Gender Differences in Metacognition: Global and Local Contrasts in Bias and Efficiency. *PsyArXiv*, 2024.01. https://doi.org/10.31234/osf.io/2gwky
