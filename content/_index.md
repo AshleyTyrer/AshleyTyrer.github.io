@@ -31,7 +31,7 @@ I am an Assistant Professor of Computational Neuroscience at Aarhus University. 
 
 ## Bio
 
-- **Current position:** Assistant Professor of Computational Neuroscience, Aarhus University, Denmark
+- **Current position:** Assistant Professor of Computational Neuroscience, [Embodied Computation Group](https://www.the-ecg.org/), Aarhus University, Denmark
 - **PhD:** University of Bristol, 2021. Wellcome Trust PhD Fellowship in Neural Dynamics. Thesis title: "*Modelling of Behaviour and Neuroimaging in Decision Making and Memory Through Application of Variational Bayesian Methods, In Health and Disease*". [Link to Thesis](https://research-information.bris.ac.uk/en/studentTheses/modelling-of-behaviour-and-neuroimaging-in-decision-making-and-me/) Supervisor: Prof Rosalyn Moran
 - **BSc:** University of Edinburgh, UK 2016. First Class (Hons) in Biomedical Sciences (Neuroscience)
 
