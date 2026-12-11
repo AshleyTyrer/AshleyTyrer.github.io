@@ -8,9 +8,9 @@ weight = 40
 
 ## Peer-Reviewed Publications
 
-**Tyrer A**, Ehmsen JF, Hoogervorst K, Nikolova N, Pando-Naude V, Steenkjær CH, Courtin AS, Kluger DS, Fardo F, Hauser T, Bavato F, et al. (2026). Peripheral beta-blockade differentially enhances cardiac and respiratory interoception. *Nature Communications (in press)*. Preprint: https://doi.org/10.1101/2025.02.28.640776
+**Tyrer A**, Ehmsen JF, Hoogervorst K, Nikolova N, Pando-Naude V, Steenkjær CH, Courtin AS, Kluger DS, Fardo F, Hauser TU, Bavato F, et al. (2026). Peripheral beta-blockade differentially enhances cardiac and respiratory interoception. *Nature Communications (in press)*. Preprint: https://doi.org/10.1101/2025.02.28.640776
 
-**Tyrer A**, Nikolova N, Dubois M, Banellis L, Vejlø M, Hauser T, Allen M (2026). Cortical Microstructural Variations Correlate with Individual Differences in Gamified Exploration–Exploitation Behaviours. *Computational Psychiatry*, 10(1). https://doi.org/10.5334/cpsy.164 
+**Tyrer A**, Nikolova N, Dubois M, Banellis L, Vejlø M, Hauser TU, Allen M (2026). Cortical Microstructural Variations Correlate with Individual Differences in Gamified Exploration–Exploitation Behaviours. *Computational Psychiatry*, 10(1). https://doi.org/10.5334/cpsy.164 
 
 Hoogervorst K, Bavato F, **Tyrer A**, Allen M (2026). Dissociating Accuracy and Metacognition in Nutritional Judgements. *Cognition*, 278. https://doi.org/10.1016/j.cognition.2026.106744
 
@@ -27,6 +27,8 @@ Dewari PS, Southgate B, Mccarten K, Monogarov G, O'Duibhir E, Quinn N, **Tyrer A
 ## Preprints
 
 Hoogervorst K, Banellis L, Everaerts S, Bavato F, **Tyrer A**, Allen M (2026). Cardiac-confidence coupling is modulated by sensory but not higher-order uncertainty. *bioRxiv*, 2026. https://doi.org/10.64898/2026.11.13.765855
+
+Bavato F, Fardo F, **Tyrer A**, Mason N, Ramaekers J, Allen M (2026). Large language models map bodily experience across psychoactive drugs. *PsyArXiv*, 2026. https://doi.org/10.31234/jhgse
 
 Vejlø M, Nikolova N, Banellis L, **Tyrer A**, Skvortsova V, Hauser T, Allen M (2026). Dissociable microstructural correlates of learning rate and learning noise in gamified reward-based decision-making. *bioRxiv*, 2026. https://doi.org/10.64898/2026.02.24.707646
 
