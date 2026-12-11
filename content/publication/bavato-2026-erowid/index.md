@@ -18,10 +18,12 @@ publication_short: "*PsyArXiv*"
 abstract: ""
 
 tags:
-  - 
-  - 
-  - 
-  - 
+  - Interoception
+  - Computational Modelling
+  - Computational Psychiatry
+  - Psychopharmacology
+  - Pharmacology
+  - Large Language Models
 
 featured: false
 
