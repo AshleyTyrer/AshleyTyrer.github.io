@@ -32,7 +32,7 @@ Bavato F, Fardo F, **Tyrer A**, Mason N, Ramaekers J, Allen M (2026). Large lang
 
 Vejlø M, Nikolova N, Banellis L, **Tyrer A**, Skvortsova V, Hauser T, Allen M (2026). Dissociable microstructural correlates of learning rate and learning noise in gamified reward-based decision-making. *bioRxiv*, 2026. https://doi.org/10.64898/2026.02.24.707646
 
-Hoogervorst K, Banellis L, Fardo F, Xue K, **Tyrer A**, Rahnev D, Allen M (2024). Gender Differences in Metacognition: Global and Local Contrasts in Bias and Efficiency. *PsyArXiv*, 2024.01. https://doi.org/10.31234/osf.io/2gwky
+Hoogervorst K, Banellis L, Fardo F, Xue K, **Tyrer A**, Rahnev D, Allen M (2024). Women set a higher bar for confidence: a domain-graded gender difference in local and global metacognitive bias. *PsyArXiv*, 2024.01. https://doi.org/10.31234/osf.io/2gwky
 
 ---
 
