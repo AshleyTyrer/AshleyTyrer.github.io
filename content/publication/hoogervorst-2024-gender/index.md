@@ -1,5 +1,5 @@
 ---
-title: "Gender differences in metacognition: global and local contrasts in bias and efficiency"
+title: "Women set a higher bar for confidence: a domain-graded gender difference in local and global metacognitive bias"
 authors:
   - Kelly Hoogervorst
   - Leah Banellis
